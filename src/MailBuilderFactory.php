@@ -4,6 +4,7 @@ namespace Contributte\Mailing;
 
 class MailBuilderFactory implements IMailBuilderFactory
 {
+
 	protected ?string $defaultSender = null;
 
 	/**
@@ -13,7 +14,8 @@ class MailBuilderFactory implements IMailBuilderFactory
 		protected array $params,
 		protected IMailSender $sender,
 		protected IMailTemplateFactory $templateFactory,
-	) {
+	)
+	{
 		$this->defaultSender = $params['defaultSender'] ?? null;
 	}
 
