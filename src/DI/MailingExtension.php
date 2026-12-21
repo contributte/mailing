@@ -37,7 +37,8 @@ class MailingExtension extends CompilerExtension
 
 		$builder->addDefinition($this->prefix('builderFactory'))
 			->setType(IMailBuilderFactory::class)
-			->setFactory(MailBuilderFactory::class, ['params' => [
+			->setFactory(MailBuilderFactory::class, [
+		'params' => [
 				'defaultSender' => $config->defaultSender,
 			]]);
 
